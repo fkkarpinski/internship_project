@@ -1,50 +1,21 @@
 [project]
 name = "internship-project"
 version = "0.1.0"
-description = "A research project on pharmacology"
+description = "Reanalysis of a HaloTag-MOR deep mutational scanning dataset"
 readme = "README.md"
+requires-python = ">=3.11"
 authors = [
     { name = "Franciszek Karpinski", email = "franek.karpinski1@gmail.com" }
 ]
-requires-python = ">=3.11"
 dependencies = [
-    "biopython>=1.88",
-    "matplotlib>=3.11.2",
-    "numpy>=2.4.6",
     "pandas>=3.1.0",
-    "py3dmol>=2.5.5",
-    "rdkit>=2026.9.1",
-    "scikit-learn>=1.9.1",
+    "numpy>=2.4.6",
     "scipy>=1.17.1",
+    "matplotlib>=3.11.2",
     "seaborn>=0.13.2",
-    "shap>=0.51.0",
+    "rdkit>=2026.9.1",
 ]
 
-[project.scripts]
-internship-project = "internship_project:main"
-
-[build-system]
-requires = ["uv_build>=0.13.5,<0.14.0"]
-build-backend = "uv_build"
-
-[dependency-groups]
-dev = [
-    "ipykernel>=7.4.0",
-    "ipywidgets>=8.1.9",
-    "jupyterlab>=4.6.4",
-    "pytest>=9.1.1",
-    "ruff>=0.17.2",
-]
-[tool.ruff]
-line-length = 88
-target-version = "py311"
-
-[tool.ruff.lint]
-select = [
-    "E4",
-    "E7",
-    "E9",
-    "F",
-    "I",
-    "B"
-]
+# Dependencies are installed from requirements.txt; see README.md.
+# This file is kept minimal: the notebooks locate the project root by
+# looking for pyproject.toml next to data/raw/, so do not delete it.
