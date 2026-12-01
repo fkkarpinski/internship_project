@@ -1,0 +1,4 @@
+profile_definition,n_variants,n_positions,mean_pair_r,naloxone_naltrexone_r
+"Unweighted mean, all variants (used downstream)",5519,291,0.6189779101132346,0.7184178744737485
+"Unweighted mean, LFSR < 0.1 for >= 1 ligand",3650,290,0.6110305008303055,0.7078168616951174
+"Inverse-variance weighted mean, all variants",5519,291,0.6207939425283808,0.7220839517182381

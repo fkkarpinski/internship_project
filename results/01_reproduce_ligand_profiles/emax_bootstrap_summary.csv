@@ -1,0 +1,7 @@
+quantity,value
+Point-estimate rho,-0.9692307692307693
+Bootstrap median rho,-0.9296703296703297
+Bootstrap 2.5th percentile,-0.9780219780219781
+Bootstrap 97.5th percentile,-0.8417582417582418
+Share of draws with rho <= -0.96,0.158
+Share of draws whose Emax rank order differs from the point estimate,1.0

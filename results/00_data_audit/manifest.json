@@ -1,0 +1,59 @@
+{
+  "inputs": {
+    "variants": {
+      "path": "data/raw/01_variant_scores.csv",
+      "sha256": "e54b54f694d59103b86f73b314dd92f0138397c5154021e4e56811a6ac4931a1"
+    },
+    "dose_response": {
+      "path": "data/raw/02_dose_response_scores.csv",
+      "sha256": "ed691637e150fd8a03cecd548781bd9056d6eb817b748069ef91fe7b0fb3ac4d"
+    },
+    "positions": {
+      "path": "data/raw/03_position_summary.csv",
+      "sha256": "f2adcf6af5d914a3d23b77cd7098e49577fe7b99b6ed558397f12114f76e5515"
+    },
+    "position_lof_gof": {
+      "path": "data/raw/04_position_lof_gof.csv",
+      "sha256": "fb03e672af1ba47f4ab7e124991b87d02852111ea548f40664bf4edf5a59e427"
+    },
+    "ligands": {
+      "path": "data/raw/05_ligand_summary.csv",
+      "sha256": "fda6e41aa897388354515db2ebec50ef6c051473c35cf7e7beec2ef004ddef66"
+    },
+    "smiles": {
+      "path": "data/raw/raw_smiles.tsv",
+      "sha256": "299bf181cf00b07819161ca565a225d3c4be6484a26578c5435a320882eb6b91"
+    }
+  },
+  "outputs": {
+    "lfsr_signal_by_ligand.csv": "5f01a199645b257c1901df7203f39bc62e9c385c03f0e7badc51709e37c57927",
+    "lfsr_weighting_sensitivity.csv": "f556c2efaa35c67b322588836b138af4b5d8d13d21c8612fe17ba030e93b0446",
+    "ligand_reliability.csv": "bffe0a33ff2603a032473b2ea76b56546fb063eb11bc28d9d3dc7cbd5d060a4d",
+    "pair_disattenuated_r.csv": "37d729b70572f5f7bccd7017c76aea27673bc208c7c8725516c73a3e027254db",
+    "position_profile_correlations.csv": "674b20307f8cac56cd9f7ef51dde304b5557491746123be44783811b05e258ac",
+    "smiles_audit.csv": "2864678004d591d447aecae7a799e9604085ec1bafb9909cf223c87b436b7eeb"
+  },
+  "environment": {
+    "python": "3.11.17",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "3.1.0",
+      "scipy": "1.17.1",
+      "matplotlib": "3.11.2",
+      "seaborn": "0.13.2",
+      "rdkit": "2026.9.1"
+    }
+  },
+  "notebook": "00_data_audit.ipynb",
+  "cohort_definition": "missense; positions 65-355 inclusive; complete 15-ligand effects",
+  "cohort_size": 5519,
+  "reliability": {
+    "estimator": "within-position split-half of position means, Spearman-Brown corrected",
+    "n_repeats": 200,
+    "seed": 20251201,
+    "interval": "2.5-97.5 percentile over repeats"
+  },
+  "smiles_audit": "InChIKey comparison against data/reference/ligand_identifiers.csv",
+  "scope": "Quality control, cohort reconstruction, measurement reliability; no confirmatory tests"
+}

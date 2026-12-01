@@ -3,5 +3,8 @@ Complete variants,5519.0,5519.0
 Positions,291.0,291.0
 PC1 variance (%),49.12217141089578,49.1
 PC2 variance (%),10.2125034024034,10.2
+Max abs error vs supplied variant scores,3.241851231905457e-14,0.0
+Max abs error vs supplied ligand loadings,4.334310688136611e-13,0.0
+Max abs error vs supplied position means,1.1102230246251565e-16,0.0
 PC1 vs surface rho,-0.5123911245572579,-0.51
 PC2 loading vs Emax rho,-0.9692307692307693,-0.96

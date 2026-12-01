@@ -3,6 +3,12 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 
+# Tool caches (Ruff is no longer part of this project; the cache is a leftover)
+.ruff_cache/
+
+# Scratch space
+tmp/
+
 # Virtual environments
 .venv/
 venv/
@@ -21,6 +27,11 @@ venv/
 data/**
 !data/**/
 !**/.gitkeep
+# Keep the data-version record and the small reference metadata
+!data/raw/CHECKSUMS.sha256
+!data/raw/SOURCES.md
+!data/reference/*.csv
+!data/reference/*.md
 
 # Generated results: figures are ignored, small tables are kept
 results/**

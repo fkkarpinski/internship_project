@@ -1,0 +1,48 @@
+{
+  "inputs": {
+    "variants": {
+      "path": "data/raw/01_variant_scores.csv",
+      "sha256": "e54b54f694d59103b86f73b314dd92f0138397c5154021e4e56811a6ac4931a1"
+    },
+    "ligands": {
+      "path": "data/raw/05_ligand_summary.csv",
+      "sha256": "fda6e41aa897388354515db2ebec50ef6c051473c35cf7e7beec2ef004ddef66"
+    },
+    "upstream_position_means": {
+      "path": "results/01_reproduce_ligand_profiles/position_mean_effects.csv",
+      "sha256": "95c9a2f1038545485abf913d9550997e093e71f2837a0d5edfbb41a227b7462e"
+    },
+    "upstream_reliability": {
+      "path": "results/00_data_audit/ligand_reliability.csv",
+      "sha256": "bffe0a33ff2603a032473b2ea76b56546fb063eb11bc28d9d3dc7cbd5d060a4d"
+    }
+  },
+  "outputs": {
+    "candidate_variants.csv": "6f24a5955ca9ab692844df410043e0a3dede57cdf49222d31c279d233f44f314",
+    "position_tests.csv": "4632fad8e127e35d74dffea54eb0916946a7bdd7552b284f5127d542fe796298"
+  },
+  "environment": {
+    "python": "3.11.17",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "3.1.0",
+      "scipy": "1.17.1",
+      "matplotlib": "3.11.2",
+      "seaborn": "0.13.2",
+      "rdkit": "2026.9.1"
+    }
+  },
+  "notebook": "03_naloxone_naltrexone.ipynb",
+  "test": {
+    "statistic": "one-sample t-test on within-position delta, two-sided",
+    "null": "mean delta = 0 at the position",
+    "pairing": "delta computed per variant, so ligand error covariance is not needed",
+    "n_tests": 291,
+    "multiplicity": "Benjamini-Hochberg; Bonferroni reported alongside",
+    "fdr_level": 0.05,
+    "n_selected": 11
+  },
+  "selection_history": "Hypothesis from notebook 02 residuals on the same data; pair chosen from 105; local window 160-185 chosen post hoc. Exploratory, not confirmatory.",
+  "scope": "Hypothesis-generating position screen for one ligand pair"
+}

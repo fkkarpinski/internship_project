@@ -13,20 +13,47 @@
       "sha256": "f2adcf6af5d914a3d23b77cd7098e49577fe7b99b6ed558397f12114f76e5515"
     }
   },
-  "python": "3.11.17",
-  "packages": {
-    "numpy": "2.4.6",
-    "pandas": "3.1.0",
-    "scipy": "1.17.1",
-    "matplotlib": "3.11.2",
-    "seaborn": "0.13.2"
+  "outputs": {
+    "association_summary.csv": "5dafea2a752c380403ca129a38ac0a600190647020645ed64aaf7d241ca687eb",
+    "emax_bootstrap_summary.csv": "d478bc27449c15e4e8a9a20b49bd8ef25cbe4ce13cfa1458b6290da18792cc9a",
+    "ligand_pca_loadings.csv": "ab4ac8784019ea1b2cc0758689e573d6d27dcd2e18d9bea84547e0a25dba6743",
+    "ligand_profile_correlations.csv": "ddab7acfc88cc910b62c18986e769ace83d568fd02f97895e458533b337c8593",
+    "ligand_profile_distances.csv": "bdf97d72b84f964541e1d94ec9fe737519cca6ea53862822b97069728d03bc4a",
+    "ligand_profile_pairs.csv": "df8ed26f41ac5001910e78d7e432051ee1f2397ce9a5787cefa316daae4c958f",
+    "pca_explained_variance.csv": "d2de0a2fd5332235126a0235118c4b1e590cab8f1dc3617d23699129fd73e395",
+    "pca_reference_comparison.csv": "79e9ed5694c1f664b37941df7083eb0af8d2acf4cf76348947651681ef8e4a66",
+    "position_mean_effects.csv": "95c9a2f1038545485abf913d9550997e093e71f2837a0d5edfbb41a227b7462e",
+    "reproduction_report.csv": "88bf7795d0ef2bc6e410761d32a21d0a10d6f028c7829f88557770b9639d3566",
+    "spearman_rank_grid.csv": "dc61e6d99f549ec079a6b8d8be46d9f1fa61d0a8cca847008ec4e1afd8b4aea5",
+    "variant_pca_scores.csv": "4fb2c04678595fb60d00e3f29ad2b3e623667fc90a770697171994ba765babc1"
   },
-  "selection": "missense; positions 65–355 inclusive; complete 15-ligand effects",
+  "environment": {
+    "python": "3.11.17",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "3.1.0",
+      "scipy": "1.17.1",
+      "matplotlib": "3.11.2",
+      "seaborn": "0.13.2",
+      "rdkit": "2026.9.1"
+    }
+  },
+  "notebook": "01_reproduce_ligand_profiles.ipynb",
+  "selection": "missense; positions 65-355 inclusive; complete 15-ligand effects",
   "pca_standardisation_ddof": 0,
   "loading_convention": "V * S",
-  "sign_alignment": "supplied variant PCA scores, separately for PC1–3",
+  "sign_alignment": "supplied variant PCA scores, separately for PC1-3",
   "missing_emax_ligands": [
     "SR17018"
   ],
-  "scope": "Numerical Figure 5 PCA and profile-correlation reproduction; no chemistry or confirmatory tests"
+  "emax_bootstrap": {
+    "draws": 2000,
+    "seed": 20251201,
+    "bounds": [
+      -20.0,
+      130.0
+    ]
+  },
+  "scope": "Numerical reproduction of the Figure 5 variant PCA, position means and rank associations. Does not reproduce the KDE panels as figures, the R heatmap clustering, or the separate position-level PCA."
 }

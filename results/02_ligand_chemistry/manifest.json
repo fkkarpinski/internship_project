@@ -1,0 +1,94 @@
+{
+  "inputs": {
+    "variants": {
+      "path": "data/raw/01_variant_scores.csv",
+      "sha256": "e54b54f694d59103b86f73b314dd92f0138397c5154021e4e56811a6ac4931a1"
+    },
+    "ligands": {
+      "path": "data/raw/05_ligand_summary.csv",
+      "sha256": "fda6e41aa897388354515db2ebec50ef6c051473c35cf7e7beec2ef004ddef66"
+    },
+    "smiles": {
+      "path": "data/raw/raw_smiles.tsv",
+      "sha256": "299bf181cf00b07819161ca565a225d3c4be6484a26578c5435a320882eb6b91"
+    },
+    "upstream_profile_pairs": {
+      "path": "results/01_reproduce_ligand_profiles/ligand_profile_pairs.csv",
+      "sha256": "df8ed26f41ac5001910e78d7e432051ee1f2397ce9a5787cefa316daae4c958f"
+    },
+    "upstream_position_means": {
+      "path": "results/01_reproduce_ligand_profiles/position_mean_effects.csv",
+      "sha256": "95c9a2f1038545485abf913d9550997e093e71f2837a0d5edfbb41a227b7462e"
+    },
+    "upstream_reliability": {
+      "path": "results/00_data_audit/ligand_reliability.csv",
+      "sha256": "bffe0a33ff2603a032473b2ea76b56546fb063eb11bc28d9d3dc7cbd5d060a4d"
+    },
+    "ligand_identifiers": {
+      "path": "data/reference/ligand_identifiers.csv",
+      "sha256": "161bee9c118ce272ffe4f27a561759605cf97e4c9fff5ccd6e58a31b96f0b1db"
+    }
+  },
+  "outputs": {
+    "coefficient_intervals.csv": "657a38098a203e2dd9c2f0021adbb548b56bd1c648b8543f442b8941b795492a",
+    "control_sensitivity.csv": "610abb3383b7007858dafbe9f7da239d0a385cb8908a805d7b27c30ce1484bf8",
+    "emax_bootstrap.csv": "e2d7e074ea4592403fcfb090196e7e4c9409ede96440b5472fd6a13ef6ed674e",
+    "leave_one_ligand_out.csv": "19643ffb8119d45905ca09a5b1d956fc58719cccfa3bac239466bbae2b911627",
+    "ligand_pairs_combined.csv": "26ee9018f886a13d214a298d4d401e33c509c76ea728b037a0ff95074e6151b6",
+    "ligand_pairs_with_efficacy.csv": "e17fbeb31d6a3b73ee45ca9e56260a2e4c0e91e8057d82b760eedd6ef2b648e1",
+    "ligand_tanimoto_similarity.csv": "31699fa07290fe6b52f32d5acf212c9721e41c222adcba74094657ec15d64bd8",
+    "power_analysis.csv": "010a4b27f7c765531d386f6a0e908aaa9feb3090cdb8411fc30118f73f144bce",
+    "profile_structure_summary.csv": "437791b8f542a02df5963d77c7ae94a1f88d8537bfbbe761f151166a780d4696",
+    "raw_association.csv": "c2d2c526bb40c1c9c0106469f7fdc6e45ff7963b87966498e3a370cea18b3765",
+    "reference_model_coefficients.csv": "04ec5afa6a8f3535c91dbd98d8b8ca8305639a13e31ffb0c9529ed1fd8cde389",
+    "reference_summary.csv": "06393a32b7cb10c0565b02c3dbc552607536af6c75d399f912d8eb32075897b3",
+    "shared_component_models.csv": "bf33acc0854a513575778aafef2716e4da2580c24d2db0b8a19d5b3b2d2ec3e0",
+    "specification_axis_summary.csv": "e6f2c91c2ae981bbe57dc36de1b73c9485d3c56ca7052001c65791d5434bf8f7",
+    "specification_grid.csv": "ff748f49773046ce7e6188762ddeb0b0e207365650d4052ae85ebc1ad0c755a7"
+  },
+  "environment": {
+    "python": "3.11.17",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "3.1.0",
+      "scipy": "1.17.1",
+      "matplotlib": "3.11.2",
+      "seaborn": "0.13.2",
+      "rdkit": "2026.9.1"
+    }
+  },
+  "notebook": "02_ligand_chemistry.ipynb",
+  "modelling_sample": {
+    "n_pairs": 91,
+    "n_ligands": 14,
+    "excluded_for_missing_emax": [
+      "SR17018"
+    ]
+  },
+  "reference_specification": {
+    "profiles": "position_raw",
+    "chemistry": "tanimoto_morgan_r2",
+    "controls": [
+      "emax_mean",
+      "emax_gap"
+    ],
+    "response": "r"
+  },
+  "inference": {
+    "test": "Freedman-Lane ligand-level permutation",
+    "n_permutations": 9999,
+    "grid_permutations": 1999,
+    "seed": 20251201,
+    "omitted": "nominal regression p-values and F-tests on pairs (dependence)"
+  },
+  "emax_bootstrap": {
+    "draws": 2000,
+    "seed": 20251201,
+    "bounds": [
+      -20.0,
+      130.0
+    ]
+  },
+  "scope": "Exploratory; hypothesis and reference specification chosen after inspecting these data"
+}

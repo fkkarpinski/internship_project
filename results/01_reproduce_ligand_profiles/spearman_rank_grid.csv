@@ -1,0 +1,14 @@
+swapped_pair,sum_d_squared,rho,prints_as_-0.96
+C6guano <-> Fentanyl,888.0,-0.9516483516483516,False
+Morphine <-> DAMGO,892.0,-0.9604395604395604,True
+Naloxone <-> Naltrexone,894.0,-0.9648351648351647,True
+Naltrexone <-> Nalbuphine,894.0,-0.9648351648351647,True
+Nalbuphine <-> Buprenorphine,894.0,-0.9648351648351647,True
+Buprenorphine <-> Butorphanol,894.0,-0.9648351648351647,True
+Butorphanol <-> MP,894.0,-0.9648351648351647,True
+MP <-> TRV130,894.0,-0.9648351648351647,True
+TRV130 <-> PZM21,894.0,-0.9648351648351647,True
+PZM21 <-> Methadone,894.0,-0.9648351648351647,True
+Methadone <-> C6guano,894.0,-0.9648351648351647,True
+Carfentanil <-> Morphine,898.0,-0.9736263736263737,False
+Fentanyl <-> Carfentanil,900.0,-0.9780219780219781,False

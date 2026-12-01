@@ -1,0 +1,5 @@
+control_set,partial_r
+None (raw Pearson),0.1597646388039211
+Mean Emax only,0.46092532721990426
+Absolute Emax difference only,0.08668075695082042
+Mean Emax + absolute difference (reference),0.25175711826054104
