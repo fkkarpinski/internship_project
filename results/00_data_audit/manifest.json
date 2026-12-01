@@ -29,7 +29,8 @@
     "lfsr_signal_by_ligand.csv": "5f01a199645b257c1901df7203f39bc62e9c385c03f0e7badc51709e37c57927",
     "lfsr_weighting_sensitivity.csv": "f556c2efaa35c67b322588836b138af4b5d8d13d21c8612fe17ba030e93b0446",
     "ligand_reliability.csv": "bffe0a33ff2603a032473b2ea76b56546fb063eb11bc28d9d3dc7cbd5d060a4d",
-    "pair_disattenuated_r.csv": "37d729b70572f5f7bccd7017c76aea27673bc208c7c8725516c73a3e027254db",
+    "pair_disattenuated_r.csv": "053439c0c3a8e57b42116919474bae2a8356c5c5d91ed1de761a5884c327fd1c",
+    "panel_connectedness.csv": "20d3ad89750ec765bed4394070e19fc539d01e524a2e1808479c23cb6feb0780",
     "position_profile_correlations.csv": "674b20307f8cac56cd9f7ef51dde304b5557491746123be44783811b05e258ac",
     "smiles_audit.csv": "2864678004d591d447aecae7a799e9604085ec1bafb9909cf223c87b436b7eeb"
   },

@@ -103,14 +103,27 @@ with efficacy (Spearman rho = 0.73, p = 0.003), so pair correlations involving
 low-efficacy ligands are attenuated more than others. That is a multiplicative
 distortion, which no additive linear term in Emax can remove.
 
-**Naloxone against naltrexone.** Their profiles correlate at 0.718 with a
-measurement ceiling of 0.852, so attenuation explains about half the gap from 1
-and the disattenuated correlation is 0.84. A real difference remains. Of the 291
-positions, 11 pass a paired t-test at FDR 0.05 and 2 survive Bonferroni. Only 4
-of the 10 positions previously reported as the largest absolute differences
-survive: A177 and Y168 in particular do not, because their large position means
-come with the largest within-position spreads in the comparison. Notebooks 04 and
-05 were built on A177, Y168 and N276, and all three carry a note to that effect.
+**Naloxone against naltrexone, reframed.** Their profiles correlate at 0.718
+with a measurement ceiling of 0.852, so attenuation explains about half the gap
+from 1 and the disattenuated correlation is 0.84. But 0.718 is **not** a low
+correlation for this panel. Like for like: observed 0.718 against a
+morphinan-pair median of 0.616 and a panel median of 0.651; disattenuated 0.843
+against 0.687 and 0.722. The pair ranks 13th of 15 morphinan pairs, so these two
+are each other's nearest neighbour by a wide margin.
+
+The real asymmetry is elsewhere. Naloxone is the least typical profile in the
+whole panel (mean disattenuated r of 0.280 to the other 14) and naltrexone the
+second least (0.493) - they are the only antagonists - but naloxone sits 0.213
+further out than naltrexone. That gap is what produces the opposite-signed
+residuals in notebook 02, and it is the thing worth explaining. The original
+motivation, "two similar ligands correlate surprisingly little", does not hold.
+
+Of the 291 positions, 11 pass a paired t-test at FDR 0.05 and 2 survive
+Bonferroni. Only 4 of the 10 positions previously reported as the largest
+absolute differences survive: A177 and Y168 in particular do not, because their
+large position means come with the largest within-position spreads in the
+comparison. Notebooks 04 and 05 were built on A177, Y168 and N276, and all three
+carry a note to that effect.
 
 **The chemistry question.** On the reference specification the partial
 correlation is 0.252 with a ligand-level permutation p of 0.081, a jackknife 95%
