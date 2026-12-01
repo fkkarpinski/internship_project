@@ -1,0 +1,3 @@
+comparison,paired_n,spearman_rho,paper_reported_rho,difference_from_reported
+Variant PC1 vs surface expression,5514,-0.5123911245572579,-0.51,-0.002391124557257873
+Ligand PC2 loading vs WT Emax,14,-0.9692307692307693,-0.96,-0.009230769230769376

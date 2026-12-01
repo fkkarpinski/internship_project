@@ -1,0 +1,3 @@
+model,controls,ligands,pairs,beta_tanimoto,delta_r_per_0.1_tanimoto,partial_pearson_r,mrqap_p_two_sided,permutations,seed
+Primary: mean and gap,emax_mean + emax_gap,14,91,0.16777080140093442,0.016777080140093444,0.25175711826054104,0.0811,9999,20261109
+Sensitivity: gap only,emax_gap,14,91,0.05269954169165874,0.005269954169165874,0.08668075695082049,0.5713,9999,20261109

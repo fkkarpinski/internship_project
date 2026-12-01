@@ -1,0 +1,32 @@
+{
+  "inputs": {
+    "variants": {
+      "path": "data/raw/01_variant_scores.csv",
+      "sha256": "e54b54f694d59103b86f73b314dd92f0138397c5154021e4e56811a6ac4931a1"
+    },
+    "ligands": {
+      "path": "data/raw/05_ligand_summary.csv",
+      "sha256": "fda6e41aa897388354515db2ebec50ef6c051473c35cf7e7beec2ef004ddef66"
+    },
+    "positions": {
+      "path": "data/raw/03_position_summary.csv",
+      "sha256": "f2adcf6af5d914a3d23b77cd7098e49577fe7b99b6ed558397f12114f76e5515"
+    }
+  },
+  "python": "3.11.17",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.0",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2"
+  },
+  "selection": "missense; positions 65–355 inclusive; complete 15-ligand effects",
+  "pca_standardisation_ddof": 0,
+  "loading_convention": "V * S",
+  "sign_alignment": "supplied variant PCA scores, separately for PC1–3",
+  "missing_emax_ligands": [
+    "SR17018"
+  ],
+  "scope": "Numerical Figure 5 PCA and profile-correlation reproduction; no chemistry or confirmatory tests"
+}
