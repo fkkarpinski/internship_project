@@ -22,7 +22,7 @@
     },
     "upstream_reliability": {
       "path": "results/00_data_audit/ligand_reliability.csv",
-      "sha256": "bffe0a33ff2603a032473b2ea76b56546fb063eb11bc28d9d3dc7cbd5d060a4d"
+      "sha256": "897edd09e9dee3a3884e6384947222f6a026092c07139ac8fca8b4c3ab2ea1aa"
     },
     "ligand_identifiers": {
       "path": "data/reference/ligand_identifiers.csv",
@@ -30,21 +30,26 @@
     }
   },
   "outputs": {
+    "chemistry_vs_precision.csv": "ec7cf830125067ead4c935fdd091a511903bda92a6660f44f652df7f3bfc0f27",
     "coefficient_intervals.csv": "657a38098a203e2dd9c2f0021adbb548b56bd1c648b8543f442b8941b795492a",
     "control_sensitivity.csv": "610abb3383b7007858dafbe9f7da239d0a385cb8908a805d7b27c30ce1484bf8",
     "emax_bootstrap.csv": "e2d7e074ea4592403fcfb090196e7e4c9409ede96440b5472fd6a13ef6ed674e",
     "leave_one_ligand_out.csv": "19643ffb8119d45905ca09a5b1d956fc58719cccfa3bac239466bbae2b911627",
-    "ligand_pairs_combined.csv": "26ee9018f886a13d214a298d4d401e33c509c76ea728b037a0ff95074e6151b6",
-    "ligand_pairs_with_efficacy.csv": "e17fbeb31d6a3b73ee45ca9e56260a2e4c0e91e8057d82b760eedd6ef2b648e1",
+    "ligand_pairs_combined.csv": "cd20c4d44088f9049ff69055d7aafe2b1435455da8478122e1e64eb01b1ce5eb",
+    "ligand_pairs_with_efficacy.csv": "778636f6606389f7f720ece7ea13c41d75bb94a5d3af8a77ba19c8466a0f934c",
     "ligand_tanimoto_similarity.csv": "31699fa07290fe6b52f32d5acf212c9721e41c222adcba74094657ec15d64bd8",
+    "pair_level_comparison.csv": "270506a2eabfd93e5f768595320b91e4b3d5c446609e0f56c3d3be5baaf75317",
+    "permutation_power.csv": "d2319ef3e6f7b1c00b0df56c972d472466fcfd78b6add1216e5b5617a8dc6645",
     "power_analysis.csv": "010a4b27f7c765531d386f6a0e908aaa9feb3090cdb8411fc30118f73f144bce",
-    "profile_structure_summary.csv": "437791b8f542a02df5963d77c7ae94a1f88d8537bfbbe761f151166a780d4696",
+    "profile_structure_summary.csv": "48dfb3802f2c01060e46abc7bf8e0c0994f5f176ba294ee1010081cca8de2212",
     "raw_association.csv": "c2d2c526bb40c1c9c0106469f7fdc6e45ff7963b87966498e3a370cea18b3765",
     "reference_model_coefficients.csv": "04ec5afa6a8f3535c91dbd98d8b8ca8305639a13e31ffb0c9529ed1fd8cde389",
-    "reference_summary.csv": "06393a32b7cb10c0565b02c3dbc552607536af6c75d399f912d8eb32075897b3",
-    "shared_component_models.csv": "bf33acc0854a513575778aafef2716e4da2580c24d2db0b8a19d5b3b2d2ec3e0",
-    "specification_axis_summary.csv": "e6f2c91c2ae981bbe57dc36de1b73c9485d3c56ca7052001c65791d5434bf8f7",
-    "specification_grid.csv": "ff748f49773046ce7e6188762ddeb0b0e207365650d4052ae85ebc1ad0c755a7"
+    "reference_summary.csv": "d289e436669a4083c77bd70b8dafb2708ce2a54d6ab61b2b9b3ec03ccba1d097",
+    "shared_component_models.csv": "a158cad700c0a094b1617dcbca690c6868e2cc29f010b53eae2d1f214a1aa97b",
+    "shared_component_reliability.csv": "ef9cb079bad97ebe2b7ff47b5b75c6c5a5c927bb872d1fb22626ad21fdcbfac4",
+    "specification_axis_summary.csv": "f8608a6adf77aa59dcbb9bbe1d79f7eceb2929af277cafef48d45d3a81619ad7",
+    "specification_grid.csv": "2a0fe8a3a8be49ecedb5573f718501d41c622a3fe3509d472d664f6f6ba63598",
+    "sr17018_sensitivity.csv": "ef5684b917d503465e81e4a4956b85803b7a4777c120c3f188bb02407b0f980d"
   },
   "environment": {
     "python": "3.11.17",

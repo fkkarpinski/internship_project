@@ -137,14 +137,12 @@ def load_smiles(root: Path | None = None, ligands: list[str] | None = None) -> p
     return table
 
 
-def author_cohort(
-    variants: pd.DataFrame, ligands: list[str], strict: bool = True
-) -> pd.DataFrame:
+def author_cohort(variants: pd.DataFrame, ligands: list[str]) -> pd.DataFrame:
     """Return the authors' PCA cohort: complete missense variants at 65-355.
 
-    With ``strict=True`` the expected size (5,519 variants over 291 positions)
-    is asserted, so a changed input file fails loudly instead of quietly
-    shifting every downstream number.
+    The expected size (5,519 variants over 291 positions) is checked, so a
+    changed input file fails loudly instead of quietly shifting every
+    downstream number.
     """
     effects = effect_columns(ligands)
     missing = [column for column in effects if column not in variants.columns]
@@ -157,15 +155,12 @@ def author_cohort(
     cohort["position"] = cohort["position"].astype(int)
     if not np.isfinite(cohort[effects].to_numpy()).all():
         raise ValueError("Non-finite ligand effects in the cohort.")
-    if strict:
-        if len(cohort) != COHORT_SIZE:
-            raise ValueError(
-                f"Expected {COHORT_SIZE} cohort variants, got {len(cohort)}."
-            )
-        positions = np.sort(cohort["position"].unique())
-        expected = np.arange(COHORT_FIRST_POSITION, COHORT_LAST_POSITION + 1)
-        if not np.array_equal(positions, expected):
-            raise ValueError("Cohort positions are not the contiguous range 65-355.")
+    if len(cohort) != COHORT_SIZE:
+        raise ValueError(f"Expected {COHORT_SIZE} cohort variants, got {len(cohort)}.")
+    positions = np.sort(cohort["position"].unique())
+    expected = np.arange(COHORT_FIRST_POSITION, COHORT_LAST_POSITION + 1)
+    if not np.array_equal(positions, expected):
+        raise ValueError("Cohort positions are not the contiguous range 65-355.")
     return cohort
 
 

@@ -13,9 +13,9 @@ from scipy import stats as sps
 __all__ = [
     "benjamini_hochberg",
     "freedman_lane_permutation",
+    "reliability_from_reported_se",
     "detectable_partial_r",
     "fisher_z",
-    "inverse_fisher_z",
     "jackknife_interval",
     "partial_correlation",
     "spearman_brown",
@@ -103,14 +103,62 @@ def split_half_reliability(
     return out
 
 
+def reliability_from_reported_se(
+    effects: np.ndarray,
+    standard_errors: np.ndarray,
+    group_codes: np.ndarray,
+) -> np.ndarray:
+    """Reliability of group means implied by the *supplied* standard errors.
+
+    This is the second, independent route to reliability, and the one that uses
+    the uncertainty the dataset ships with rather than a resampling assumption.
+    For each variable: the sampling variance of a group mean of ``k``
+    observations is ``mean(se**2) / k``, averaged over groups; reliability is
+    then ``1 - noise_variance / observed_variance`` of the group means.
+
+    The two routes answer slightly different questions and need not agree.
+    Supplied standard errors from a shrinkage or posterior model are typically
+    conservative, in which case this estimate is a *lower bound* on reliability
+    and hence yields an *upper bound* on any disattenuated correlation. A value
+    above 1 for the ratio ``observed_r / ceiling`` is the signature of that: a
+    correlation cannot exceed its own attenuation ceiling, so exceeding it means
+    the standard errors overstate the reproducible noise, errors are correlated
+    between variables, or both.
+
+    Returns one reliability per column of ``effects``.
+    """
+    effects = np.asarray(effects, dtype=float)
+    standard_errors = np.asarray(standard_errors, dtype=float)
+    if effects.shape != standard_errors.shape:
+        raise ValueError("effects and standard_errors must have the same shape.")
+    if effects.ndim != 2:
+        raise ValueError("effects must be a 2-D (observations x variables) array.")
+    group_codes = np.asarray(group_codes)
+    if group_codes.shape[0] != effects.shape[0]:
+        raise ValueError("group_codes must have one entry per observation.")
+    if not (np.isfinite(effects).all() and np.isfinite(standard_errors).all()):
+        raise ValueError("effects and standard_errors must be finite.")
+    if (standard_errors <= 0).any():
+        raise ValueError("standard_errors must be positive.")
+
+    groups = np.unique(group_codes)
+    n_variables = effects.shape[1]
+    group_means = np.empty((len(groups), n_variables))
+    mean_sampling_variance = np.empty((len(groups), n_variables))
+    for index, group in enumerate(groups):
+        rows = group_codes == group
+        size = int(rows.sum())
+        group_means[index] = effects[rows].mean(axis=0)
+        mean_sampling_variance[index] = (standard_errors[rows] ** 2).mean(axis=0) / size
+
+    noise_variance = mean_sampling_variance.mean(axis=0)
+    observed_variance = group_means.var(axis=0, ddof=1)
+    return 1.0 - noise_variance / observed_variance
+
+
 def fisher_z(r: np.ndarray | float) -> np.ndarray | float:
     """Fisher's variance-stabilising transform ``arctanh(r)``."""
     return np.arctanh(np.clip(np.asarray(r, dtype=float), -0.999999, 0.999999))
-
-
-def inverse_fisher_z(z: np.ndarray | float) -> np.ndarray | float:
-    """Inverse of :func:`fisher_z`."""
-    return np.tanh(np.asarray(z, dtype=float))
 
 
 def partial_correlation(

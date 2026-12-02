@@ -14,11 +14,13 @@
     },
     "upstream_reliability": {
       "path": "results/00_data_audit/ligand_reliability.csv",
-      "sha256": "bffe0a33ff2603a032473b2ea76b56546fb063eb11bc28d9d3dc7cbd5d060a4d"
+      "sha256": "897edd09e9dee3a3884e6384947222f6a026092c07139ac8fca8b4c3ab2ea1aa"
     }
   },
   "outputs": {
     "candidate_variants.csv": "6f24a5955ca9ab692844df410043e0a3dede57cdf49222d31c279d233f44f314",
+    "consensus_deviation.csv": "9d1bb46d6e025704e7e54602a13d323b563d5d9d99a71a4e50147f60304a5d55",
+    "ligand_deviation_calibration.csv": "9a481c12dbf8605833645b8e60a2b4562fbb82664e0ad618f775a98a19f62ca0",
     "position_tests.csv": "4632fad8e127e35d74dffea54eb0916946a7bdd7552b284f5127d542fe796298"
   },
   "environment": {
