@@ -29,6 +29,7 @@
     "lfsr_signal_by_ligand.csv": "cbf726cf4056410fc831e36792e393889c5f6959233890b18bb455896a60571e",
     "lfsr_weighting_sensitivity.csv": "f556c2efaa35c67b322588836b138af4b5d8d13d21c8612fe17ba030e93b0446",
     "ligand_reliability.csv": "897edd09e9dee3a3884e6384947222f6a026092c07139ac8fca8b4c3ab2ea1aa",
+    "naloxone_naltrexone_disattenuation.csv": "b27e28167cad19c74686da3591f106e3b32a309b1028f42d4f3cc45d4e7e0409",
     "pair_disattenuated_r.csv": "2356d6113a2e93328ab73110eaadbffae525141b69ce793e0140df6748b1851b",
     "panel_connectedness.csv": "39474cddf163fc125cf2d975db0c800ab152de0f35b4f436e8599e100ecc4868",
     "position_profile_correlations.csv": "674b20307f8cac56cd9f7ef51dde304b5557491746123be44783811b05e258ac",
@@ -53,7 +54,9 @@
     "estimator": "within-position split-half of position means, Spearman-Brown corrected",
     "n_repeats": 200,
     "seed": 20251201,
-    "interval": "2.5-97.5 percentile over repeats"
+    "interval": "2.5-97.5 percentile over repeats",
+    "note": "primary estimate; the supplied standard errors give an upper bound only (section 0.4.3)",
+    "pair_bootstrap_draws": 2000
   },
   "smiles_audit": "InChIKey comparison against data/reference/ligand_identifiers.csv",
   "scope": "Quality control, cohort reconstruction, measurement reliability; no confirmatory tests"

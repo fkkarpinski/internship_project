@@ -15,6 +15,10 @@
     "upstream_reliability": {
       "path": "results/00_data_audit/ligand_reliability.csv",
       "sha256": "897edd09e9dee3a3884e6384947222f6a026092c07139ac8fca8b4c3ab2ea1aa"
+    },
+    "upstream_disattenuation": {
+      "path": "results/00_data_audit/naloxone_naltrexone_disattenuation.csv",
+      "sha256": "b27e28167cad19c74686da3591f106e3b32a309b1028f42d4f3cc45d4e7e0409"
     }
   },
   "outputs": {

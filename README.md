@@ -13,7 +13,7 @@ efficacy already predicts?
 ```text
 data/raw/        Analysis inputs (not versioned) plus CHECKSUMS.sha256 and SOURCES.md
 data/reference/  Small versioned reference metadata: external ligand identifiers
-notebooks/       The analysis, run in order 00 to 05
+notebooks/       The analysis, run in order 00 to 03
 results/         Generated tables, figures and run manifests
 src/             Code shared by the notebooks, in internship_project/
 ```

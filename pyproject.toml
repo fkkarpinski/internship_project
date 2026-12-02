@@ -18,7 +18,6 @@ dependencies = [
 
 [project.optional-dependencies]
 notebooks = ["jupyterlab>=4.6.4", "ipykernel>=7.4.0", "ipywidgets>=8.1.9", "nbconvert>=7.16.0"]
-structures = ["biopython>=1.84", "py3Dmol>=2.4.0"]
 
 # Dependencies are installed from requirements.txt; see README.md.
 # This file is kept minimal: the notebooks locate the project root by
